@@ -130,12 +130,12 @@
                 <!-- LANGUAGE SELECTOR -->
                 <ComboBox Grid.Row="2"
                           Margin="25,0,25,30"
-                          Height="48"
+                          Height="44"
                           Background="{StaticResource DarkCard}"
-                          Foreground="White"
+                          Foreground="{StaticResource PrimaryOrange}"
                           BorderBrush="{StaticResource BorderColor}"
                           BorderThickness="1"
-                          FontSize="14"
+                          FontSize="15"
                           SelectionChanged="LanguageSelector_SelectionChanged">
                     <ComboBoxItem Content="English (US)" Tag="en" IsSelected="True"/>
                     <ComboBoxItem Content="Français" Tag="fr"/>
@@ -299,16 +299,16 @@
                             <!-- Stats (mockup) -->
                             <StackPanel Grid.Row="2" Orientation="Horizontal">
                                 <StackPanel Orientation="Horizontal" Margin="0,0,35,0">
-                                    <TextBlock Text="⏱" FontSize="22" Foreground="White" Margin="0,0,10,0"/>
+                                    <TextBlock Text="⏱" x:Name="Temps" FontSize="22" Foreground="White" Margin="0,0,10,0"/>
                                     <TextBlock Text="30 Minutes Prep" Foreground="White" FontSize="15" VerticalAlignment="Center"/>
                                 </StackPanel>
                                 <StackPanel Orientation="Horizontal" Margin="0,0,35,0">
                                     <TextBlock Text="👥" FontSize="22" Foreground="White" Margin="0,0,10,0"/>
-                                    <TextBlock Text="Serves 4" Foreground="White" FontSize="15" VerticalAlignment="Center"/>
+                                    <TextBlock Text="Serves 4" x:Name="nb_personnes" Foreground="White" FontSize="15" VerticalAlignment="Center"/>
                                 </StackPanel>
                                 <StackPanel Orientation="Horizontal">
                                     <TextBlock Text="🔥" FontSize="22" Foreground="White" Margin="0,0,10,0"/>
-                                    <TextBlock Text="450 kcal" Foreground="White" FontSize="15" VerticalAlignment="Center"/>
+                                    <TextBlock Text="450 kcal" x:Name="calories" Foreground="White" FontSize="15" VerticalAlignment="Center"/>
                                 </StackPanel>
                             </StackPanel>
                         </Grid>
